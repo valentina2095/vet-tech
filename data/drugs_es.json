@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Acepromazine",
+    "grupo": "Phenothiazine tranquilizer",
+    "uso": "Sedation in dogs and cats",
+    "efectos_secundarios": "Hypotension, bradycardia"
+  },
+  {
+    "nombre": "Epinephrine",
+    "grupo": "Adrenergic agonist",
+    "uso": "Treatment of cardiac arrest and anaphylaxis",
+    "efectos_secundarios": "Tachycardia, hypertension"
+  }
+]

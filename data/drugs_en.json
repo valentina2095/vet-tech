@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Acepromacina",
+    "grupo": "Tranquilizante fenotiazínico",
+    "uso": "Sedación en perros y gatos",
+    "efectos_secundarios": "Hipotensión, bradicardia"
+  },
+  {
+    "nombre": "Adrenalina",
+    "grupo": "Agonista adrenérgico",
+    "uso": "Tratamiento de paro cardíaco y anafilaxia",
+    "efectos_secundarios": "Taquicardia, hipertensión"
+  }
+]
